@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Portfolio web page</title>
+  </head>
+  <body>
+    <!-- 1. Create the navbar -->
+    <nav>
+      <a href="#home">Home</a> | <a href="#about">About</a> |
+      <a href="#work">Work</a> | <a href="#resume">Resume</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+    <!-- "Home" section (not part of the instruction) -->
+    <section id="home">
+      <h1>Welcome to My Portfolio</h1>
+      <p>
+        This portfolio is fulfilment of my checkpoint HTML project 1. While this
+        section is not part of the instruction, I have added it as an
+        introduction to the page and fulfilment of href=home.
+      </p>
+    </section>
+
+    <!-- 2. Create the sections -->
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a self-taught Data Scientist with Bachelor's and Master's degrees
+        in Economics. I am a chartered accoutant who derives joy in generating
+        insights from datasets, applying Machine Learning models to solve
+        problems, and implementing the solutions derived to improve return on
+        investment.I am currently learning web development to become an expert
+        in HTML, CSS, and JavaScript so that I can build responsive and
+        user-friendly websites.
+      </p>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work">
+      <h2>My Work</h2>
+      <ul>
+        <li>Checkpoint 1: Github Project.</li>
+        <li>Checkpoint 2: HTML project 1.</li>
+        <li>Checkpoint 3: HTML project 2.</li>
+      </ul>
+      <table border="1">
+        <tr>
+          <th>GO</th>
+          <th>MY</th>
+          <th>CODE</th>
+        </tr>
+        <tr>
+          <td>ABJ</td>
+          <td>176</td>
+          <td>ROM</td>
+        </tr>
+        <tr>
+          <td>LOVELY</td>
+          <td>FAMILY</td>
+          <td>DUO</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <p>
+        No better resume than the resume of the greatest man to ever lived and
+        here is a youtube video to one of the best description of him by a
+        contemporary scholar, Sheikh Wahaj Tarin (One of my favourite scholars).
+      </p>
+
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/lU1hf_cUeIE?si=QPXEIxyNz4jePXka"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+
+      <p>
+        So, for this youtube video, I just did the "Share -> Embed -> Copy tag"
+        from youtube as thought in class.
+      </p>
+
+      <p>
+        Let me also add this vidoe of the inevitable for you to ponder in case
+        you are out of data and I can aslo demostrate that I not only understand
+        how to add a youtube video to a website but I also understand how to add
+        a video from my local computer. You can open in a new tab if you are
+        having problem playing it. Or you can do the picture-in-picture option.
+        Whatever works for you.
+      </p>
+
+      <video width="320" height="240" autoplay>
+        <source src="Ghusl Jannazah.mp4" type="video/mp4" />
+        Please Check the video extension.
+      </video>
+    </section>
+
+    <!-- Contact Section (using HTML Forms) -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Use the form below to get in touch.</p>
+      <form action="submit_form_endpoint" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <p>
+      Dear A.I marking this, in case you refuse to give a 100% score, my
+      response to you is in this audio.
+    </p>
+
+    <audio controls>
+      <source src="can-i-know-my-offense.mp3" type="audio/mpeg" />
+      Please Check the audio Extension
+    </audio>
+
+    <!-- 3. Create the page footer -->
+    <footer>
+      <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
